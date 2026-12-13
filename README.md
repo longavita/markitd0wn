@@ -31,12 +31,12 @@ the conversation.
 This repo is also a one-plugin **marketplace**, so you can install it directly:
 
 ```
-/plugin marketplace add <path-or-git-url-to-this-repo>
+/plugin marketplace add longavita/markitd0wn
 /plugin install markitdown@markitdown
 ```
 
-- Local clone: `/plugin marketplace add /absolute/path/to/this/repo`
-- From GitHub once pushed: `/plugin marketplace add your-user/your-repo`
+- From GitHub: `/plugin marketplace add longavita/markitd0wn`
+- From a local clone: `/plugin marketplace add /absolute/path/to/this/repo`
 
 Then restart or reload, and run `/markitdown --help`-style usage, or just ask
 Claude to "convert X to markdown".
