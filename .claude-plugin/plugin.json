@@ -1,7 +1,7 @@
 {
   "name": "markitdown",
   "description": "Convert PDF, Office docs, images, audio, HTML, CSV/JSON/XML, EPUB, ZIP, and YouTube URLs to Markdown using Microsoft MarkItDown.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "longavita"
   },
