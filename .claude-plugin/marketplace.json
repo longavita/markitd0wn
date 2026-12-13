@@ -1,0 +1,16 @@
+{
+  "name": "markitdown",
+  "owner": {
+    "name": "longavita"
+  },
+  "metadata": {
+    "description": "A single-plugin marketplace for the MarkItDown file-to-Markdown converter."
+  },
+  "plugins": [
+    {
+      "name": "markitdown",
+      "source": "./",
+      "description": "Convert PDF, Office docs, images, audio, HTML, CSV/JSON/XML, EPUB, ZIP, and YouTube URLs to Markdown using Microsoft MarkItDown."
+    }
+  ]
+}
